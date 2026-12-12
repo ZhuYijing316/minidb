@@ -1,0 +1,3 @@
+# minidb
+
+Initial commit.
